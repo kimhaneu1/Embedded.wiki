@@ -4,6 +4,8 @@
 
 [실습환경 참고 영상](https://www.youtube.com/watch?v=a6xaDd4ikbA)
 
+#### 라즈베리파이 연결 및 PuTTY 접속
+
 1. 모바일 핫스팟을 켜고 네트워크 속성의 이름을 라즈베리파이 ID로 바꾼다.
 
 <img src="https://github.com/user-attachments/assets/909d01e9-9504-4ee1-a838-98d43a5b4bc7" width=500px>
@@ -24,6 +26,8 @@
 
 <img src="https://github.com/user-attachments/assets/7d95903b-84a9-402a-9b81-8bf98ee228fe" width=500px>
 
+***
+#### PuTTY 환경설정
 6. Advanced Options, <Select>를 선택하고 엔터키를 누릅니다.
 
 <img src="https://github.com/user-attachments/assets/84ba58df-b1b2-441b-ba00-ea64284b81c1" width=500px>
@@ -52,6 +56,9 @@
 <img src="https://github.com/user-attachments/assets/ec42da4e-6adf-454c-8413-df60081632d8" width=500px>
 <img src="https://github.com/user-attachments/assets/b593ad7e-85eb-40a3-ad0c-fadee04dbe17" width=500px>
 
+***
+
+#### VNC 접속 및 초기 설정
 11. VNC 뷰어를 켜고 File, New connection을 클릭해줍니다.
 
 <img src="https://github.com/user-attachments/assets/f67e661e-b566-449c-8e16-61b0f7cc8f4b" width=300px>
@@ -64,11 +71,15 @@
 
 <img src="https://github.com/user-attachments/assets/8199da91-251e-4dad-834f-bb2df23377ee" width=300px>
 
-22. 원격 접속된 라즈베리파이 OS
+***
+
+#### 라즈베리파이 OS 연결
+14. 원격 접속된 라즈베리파이 OS
 
 <img src="https://github.com/user-attachments/assets/60370b00-99e2-4fd2-bc36-333b21fbaec3" width=500px>
 
-23. 인터넷도 들어가집니다!
+15. 인터넷도 들어가집니다!
 
 <img src="https://github.com/user-attachments/assets/72b9a4f5-1b07-4122-b38c-6487a0969bbe" width=500px>
+
 
