@@ -34,64 +34,41 @@
 <img src="https://github.com/user-attachments/assets/ec069471-efc9-41b9-b248-abf24e0fa95d" width=500px>
 <img src="https://github.com/user-attachments/assets/9175073d-c698-40db-a9d6-5642d41f6f67" width=500px>
 
-8.
+8. <Finish>를 선택해서 재부팅을 해줍니다.
 
 <img src="https://github.com/user-attachments/assets/5c07e86b-bf63-4ce3-8758-3688e83dafd2" width=500px>
-
-10. <Finish>
-
 <img src="https://github.com/user-attachments/assets/08312d0b-746a-4b42-96ae-2f547cce938a" width=300px>
 
-
-11.
+9. Interface Options에 들어가서 VNC를 활성화해줍니다.
 
 <img src="https://github.com/user-attachments/assets/438bc723-1fe2-4485-8ecd-09b46df26d6f" width=300px>
-
-12.
-
 <img src="https://github.com/user-attachments/assets/d1b73b0e-fb5e-48e9-8997-22b1c994861d" width=300px>
-
-13.
-
 <img src="https://github.com/user-attachments/assets/071c5d09-d753-4cba-9aaf-be6d1c5a0860" width=300px>
-
-14.
-
 <img src="https://github.com/user-attachments/assets/34118356-204a-40eb-859a-f6a40afb8f23" width=300px>
 
-15.
+10. Display Options, VNC Resolution에 들어가서 해상도를 1600x1200으로 설정해줍니다.
 
 <img src="https://github.com/user-attachments/assets/9af5de58-a29e-4a06-b99b-e9ef787ea4ce" width=300px>
-
-16.
-
 <img src="https://github.com/user-attachments/assets/ec42da4e-6adf-454c-8413-df60081632d8" width=300px>
-
-17.
-
 <img src="https://github.com/user-attachments/assets/b593ad7e-85eb-40a3-ad0c-fadee04dbe17" width=700px>
 
-18.
-
-<img src="https://github.com/user-attachments/assets/85e8f7b2-9a35-4a43-a546-753589d68ebc" width=700px>
-
-19.
+11. VNC 뷰어를 켜고 File, New connection을 클릭해줍니다.
 
 <img src="https://github.com/user-attachments/assets/f67e661e-b566-449c-8e16-61b0f7cc8f4b" width=400px>
 
-20.
+12. VNC Server에 3.에서의 라즈베리파이 IP주소를 입력해주시고 Name은 아무거나 적으시면 됩니다.
 
 <img src="https://github.com/user-attachments/assets/9b87a020-9794-4d6d-9190-f31e7bb760d0" width=400px>
 
-21.
+13. Username은 pi, Password는 raspberry를 입력하고 Remember Password 체크박스를 클릭해줍니다.
 
 <img src="https://github.com/user-attachments/assets/8199da91-251e-4dad-834f-bb2df23377ee" width=400px>
 
-22.
+22. 원격 접속된 라즈베리파이 OS
 
 <img src="https://github.com/user-attachments/assets/60370b00-99e2-4fd2-bc36-333b21fbaec3" width=700px>
 
-23.
+23. 인터넷도 들어가집니다!
 
 <img src="https://github.com/user-attachments/assets/72b9a4f5-1b07-4122-b38c-6487a0969bbe" width=700px>
 
