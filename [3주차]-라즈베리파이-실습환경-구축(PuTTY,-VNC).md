@@ -4,73 +4,69 @@
 
 [실습환경 참고 영상](https://www.youtube.com/watch?v=a6xaDd4ikbA)
 
-<img src="https://github.com/user-attachments/assets/909d01e9-9504-4ee1-a838-98d43a5b4bc7" width=700px>
+<img src="https://github.com/user-attachments/assets/909d01e9-9504-4ee1-a838-98d43a5b4bc7" width=300px>
 
 1. 모바일 핫스팟을 켜고 네트워크 속성의 이름을 라즈베리파이 ID로 바꾼다.
 
 
-<img src="https://github.com/user-attachments/assets/f8810a0c-a38f-426b-bfc3-3c26e5c9b25b" width=700px>
+<img src="https://github.com/user-attachments/assets/f8810a0c-a38f-426b-bfc3-3c26e5c9b25b" width=300px>
 
 2. 라즈베리파이의 전원을 연결합니다.
 
-<img src="https://github.com/user-attachments/assets/f21c5986-fc12-4546-96cd-5bda3a159e1f" width=700px>
+<img src="https://github.com/user-attachments/assets/f21c5986-fc12-4546-96cd-5bda3a159e1f" width=300px>
 
 3. PuTTY에 접속하여 Host Name에 연결된 라즈베리파이의 IP주소를 입력합니다.
 
-<img src="https://github.com/user-attachments/assets/b944d5ec-1ea6-4eea-b9c2-a7542702abd6" width=700px>
+<img src="https://github.com/user-attachments/assets/b944d5ec-1ea6-4eea-b9c2-a7542702abd6" width=300px>
 
 4. Security Alert가 뜨면 Accept를 눌러 허용합니다.
 
-<img src="https://github.com/user-attachments/assets/7d95903b-84a9-402a-9b81-8bf98ee228fe" width=700px>
+<img src="https://github.com/user-attachments/assets/7d95903b-84a9-402a-9b81-8bf98ee228fe" width=300px>
 
 5. login as: pi, password: raspberry(보이지 않음), 밑에는 sudo raspi-config를 입력합니다.
 
-<img src="https://github.com/user-attachments/assets/84ba58df-b1b2-441b-ba00-ea64284b81c1" width=700px>
+<img src="https://github.com/user-attachments/assets/84ba58df-b1b2-441b-ba00-ea64284b81c1" width=300px>
 
 6. Advanced Options, <Select>를 선택하고 엔터키를 누릅니다.
 
-<img src="https://github.com/user-attachments/assets/66fea3d4-1632-4a7e-a67f-e62ee69d8873" width=700px>
+<img src="https://github.com/user-attachments/assets/66fea3d4-1632-4a7e-a67f-e62ee69d8873" width=300px>
 
-7. W
+7. Wayland 설정에 들어가서 Xll이라는 옵션을 활성화합니다.
 
-<img src="https://github.com/user-attachments/assets/ec069471-efc9-41b9-b248-abf24e0fa95d" width=700px>
+<img src="https://github.com/user-attachments/assets/ec069471-efc9-41b9-b248-abf24e0fa95d" width=300px>
 
-8.
+<img src="https://github.com/user-attachments/assets/9175073d-c698-40db-a9d6-5642d41f6f67" width=300px>
 
-<img src="https://github.com/user-attachments/assets/9175073d-c698-40db-a9d6-5642d41f6f67" width=700px>
+<img src="https://github.com/user-attachments/assets/5c07e86b-bf63-4ce3-8758-3688e83dafd2" width=300px>
 
-9.
+10. <Finish>
 
-<img src="https://github.com/user-attachments/assets/5c07e86b-bf63-4ce3-8758-3688e83dafd2" width=700px>
-
-10.
-
-<img src="https://github.com/user-attachments/assets/08312d0b-746a-4b42-96ae-2f547cce938a" width=700px>
+<img src="https://github.com/user-attachments/assets/08312d0b-746a-4b42-96ae-2f547cce938a" width=300px>
 
 
 11.
 
-<img src="https://github.com/user-attachments/assets/438bc723-1fe2-4485-8ecd-09b46df26d6f" width=700px>
+<img src="https://github.com/user-attachments/assets/438bc723-1fe2-4485-8ecd-09b46df26d6f" width=300px>
 
 12.
 
-<img src="https://github.com/user-attachments/assets/d1b73b0e-fb5e-48e9-8997-22b1c994861d" width=700px>
+<img src="https://github.com/user-attachments/assets/d1b73b0e-fb5e-48e9-8997-22b1c994861d" width=300px>
 
 13.
 
-<img src="https://github.com/user-attachments/assets/071c5d09-d753-4cba-9aaf-be6d1c5a0860" width=700px>
+<img src="https://github.com/user-attachments/assets/071c5d09-d753-4cba-9aaf-be6d1c5a0860" width=300px>
 
 14.
 
-<img src="https://github.com/user-attachments/assets/34118356-204a-40eb-859a-f6a40afb8f23" width=700px>
+<img src="https://github.com/user-attachments/assets/34118356-204a-40eb-859a-f6a40afb8f23" width=300px>
 
 15.
 
-<img src="https://github.com/user-attachments/assets/9af5de58-a29e-4a06-b99b-e9ef787ea4ce" width=700px>
+<img src="https://github.com/user-attachments/assets/9af5de58-a29e-4a06-b99b-e9ef787ea4ce" width=300px>
 
 16.
 
-<img src="https://github.com/user-attachments/assets/ec42da4e-6adf-454c-8413-df60081632d8" width=700px>
+<img src="https://github.com/user-attachments/assets/ec42da4e-6adf-454c-8413-df60081632d8" width=300px>
 
 17.
 
