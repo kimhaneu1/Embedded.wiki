@@ -1,3 +1,7 @@
+- 라즈비안 설치가 된 sd카드를 사용해서 실습환경을 구축했습니다.
+
+[실습환경 참고 영상](https://www.youtube.com/watch?v=a6xaDd4ikbA)
+
 1.
 
 <img src="https://github.com/user-attachments/assets/909d01e9-9504-4ee1-a838-98d43a5b4bc7" width=700px>
