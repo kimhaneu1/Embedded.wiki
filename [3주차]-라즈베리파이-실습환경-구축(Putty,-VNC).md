@@ -1,6 +1,9 @@
-- 라즈비안 설치가 된 sd카드를 사용해서 실습환경을 구축했습니다.
+라즈비안 설치가 된 sd카드를 사용해서 실습환경을 구축했습니다.[라즈비안 설치 참고 영상](https://www.youtube.com/watch?v=rFtrC11zcsc)
+
+## 라즈베리파이 실습 환경 구축
 
 [실습환경 참고 영상](https://www.youtube.com/watch?v=a6xaDd4ikbA)
+
 
 1.
 
