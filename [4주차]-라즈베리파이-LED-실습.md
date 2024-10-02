@@ -16,6 +16,8 @@
 
 <img width="490" alt="image" src="https://github.com/user-attachments/assets/8748200a-b6a9-4034-b517-a2980ddad8d8">
 
+- 아날로그 신호: 연속적인 값으로 표현되는 신호, 실제 환경에서 얻은 데이터를 처리
+- 디지털 신호: 이산적인 값으로 표현되는 신호로 0과 1로 구성된 bit형태로 정보 전달, 컴퓨터 휴대폰 데이터를 처리하는데 사용
 
 ## 1. GPIO (General Purpose Input/Output)
 
