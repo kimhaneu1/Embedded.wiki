@@ -1,6 +1,7 @@
 # Raspberry Pi GPIO 및 통신 프로토콜
 
 ## 목차
+0. [전기 전자 이론](#전기-전자-이론)
 1. [GPIO (General Purpose Input/Output)](#1-gpio-general-purpose-inputoutput)
 2. [플로팅(Floating) 현상](#2-플로팅floating-현상)
 3. [풀업 저항 (Pull-up Resistor)](#3-풀업-저항-pull-up-resistor)
@@ -8,6 +9,13 @@
 5. [통신 프로토콜](#5-통신-프로토콜)
 6. [PCIe (Peripheral Component Interconnect Express)](#6-pcie-peripheral-component-interconnect-express)
 7. [결론](#결론)
+
+## 전기 전자 이론
+
+### 아날로그와 디지털신호
+
+<img width="490" alt="image" src="https://github.com/user-attachments/assets/8748200a-b6a9-4034-b517-a2980ddad8d8">
+
 
 ## 1. GPIO (General Purpose Input/Output)
 
