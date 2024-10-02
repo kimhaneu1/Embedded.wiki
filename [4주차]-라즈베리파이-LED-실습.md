@@ -1,15 +1,142 @@
-# GPIO
-![241001-01](https://github.com/user-attachments/assets/0b016e30-e40d-4233-a787-149e1809ca37)
-![241001-000](https://github.com/user-attachments/assets/ce9c1026-876f-42e7-9026-2424493f01fc)
+# Raspberry Pi GPIO 및 통신 프로토콜
 
-# 풀업
+## 목차
+1. [GPIO (General Purpose Input/Output)](#1-gpio-general-purpose-inputoutput)
+2. [플로팅(Floating) 현상](#2-플로팅floating-현상)
+3. [풀업 저항 (Pull-up Resistor)](#3-풀업-저항-pull-up-resistor)
+4. [풀다운 저항 (Pull-down Resistor)](#4-풀다운-저항-pull-down-resistor)
+5. [통신 프로토콜](#5-통신-프로토콜)
+6. [PCIe (Peripheral Component Interconnect Express)](#6-pcie-peripheral-component-interconnect-express)
+7. [결론](#결론)
 
-![241001-02](https://github.com/user-attachments/assets/801669bd-aa33-4bfe-9b83-b704eddeed9f)
+## 1. GPIO (General Purpose Input/Output)
+
+<img width=500px src="https://github.com/user-attachments/assets/72de21d2-6dfb-4a9f-8edd-4dede41d921a">
+
+GPIO는 Raspberry Pi의 핵심 기능으로, 다양한 전자 장치와의 상호작용을 가능하게 합니다.
+
+### GPIO 핀의 주요 기능:
+- **입력**: 스위치 등 외부 장치로부터 신호 수신
+- **출력**: LED 같은 장치 제어
+- **PWM**: 서보 모터와 같은 장치의 속도 및 위치 제어
+
+### GPIO 제어 방식:
+- Python의 RPi.GPIO 라이브러리 사용
+- C/C++, Scratch, Node.js 등 다양한 언어로 제어 가능
+
+### 구조도
+
+<img width="424" alt="image" src="https://github.com/user-attachments/assets/7235ea72-19e8-4734-82f5-b2ec07a47256">
+
+### 예제 코드
+
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/0b016e30-e40d-4233-a787-149e1809ca37">
+
+### 실행 결과
+
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/ce9c1026-876f-42e7-9026-2424493f01fc">
+
+
+## 2. 플로팅(Floating) 현상
+
+택트(Tact) 스위치를 GPIO에 직접 연결할 때 발생하는 문제입니다. 스위치의 상태(on/off)와 관계없이 입력값이 불안정해지는 현상을 말합니다.
+
+### 원인:
+- 스위치가 열려있을 때, 입력 핀이 HIGH와 LOW 사이의 불안정한 상태에 놓임
+- 이로 인해 잘못된 신호 감지 가능성 증가
+
+## 3. 풀업 저항 (Pull-up Resistor)
+
+<img width="322" alt="image" src="https://github.com/user-attachments/assets/7a56e222-096d-4395-97a3-6936885685f5">
+
+
+풀업 저항은 전원(VCC)과 입력 핀 사이에 연결되어 플로팅 현상을 방지합니다.
+
+### 동작 원리:
+1. **스위치 OFF (열림)**:
+   - 전류: VCC → 저항 → 입력 핀
+   - 입력 핀 상태: HIGH (1)
+
+2. **스위치 ON (닫힘)**:
+   - 전류: 저항 → 스위치 → GND
+   - 입력 핀 상태: LOW (0)
+
+### 특징:
+- Raspberry Pi는 내부 풀업 저항을 소프트웨어로 활성화 가능
+- 외부 풀업 저항 사용 시 더 안정적인 동작 가능
+
+### 구조도
+
+<img width="374" alt="image" src="https://github.com/user-attachments/assets/c5675ac3-a760-4829-9877-50a745ffc630">
+
+### 예제 코드
+
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/801669bd-aa33-4bfe-9b83-b704eddeed9f">
+
+### 실행 결과
 
 https://github.com/user-attachments/assets/15a1d4c4-8b6f-48b9-b731-2cc45f4002ea
 
-# 풀다운
+## 4. 풀다운 저항 (Pull-down Resistor)
 
-![241001-03](https://github.com/user-attachments/assets/5f9f9f56-47e2-4a1b-ab0e-2f5787b581a0)
+풀다운 저항은 입력 핀과 접지(GND) 사이에 연결되어 플로팅 현상을 방지합니다.
+
+### 동작 원리:
+1. **스위치 OFF (열림)**:
+   - 전류: 입력 핀 → 저항 → GND
+   - 입력 핀 상태: LOW (0)
+
+2. **스위치 ON (닫힘)**:
+   - 전류: VCC → 스위치 → 입력 핀
+   - 입력 핀 상태: HIGH (1)
+
+### 구조도
+
+<img width="371" alt="image" src="https://github.com/user-attachments/assets/3f62e2cc-958d-4e43-babb-7e67baa290c3">
+
+### 예제 코드
+
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/5f9f9f56-47e2-4a1b-ab0e-2f5787b581a0">
+
+### 실행 결과
 
 https://github.com/user-attachments/assets/957896aa-0411-40e7-aebc-5ea38d5188fd
+
+
+## 5. 통신 프로토콜
+
+Raspberry Pi는 다양한 통신 프로토콜을 지원하여 외부 장치와의 데이터 교환을 가능하게 합니다.
+
+### I2C (Inter-Integrated Circuit)
+- **특징**: 마스터-슬레이브 방식의 양방향 통신
+- **핀**: SDA (데이터), SCL (클럭)
+- **속도**: 기본 100kHz, 최대 3.4MHz
+- **활용**: 온도 센서, RTC, LCD 디스플레이 등
+
+### SPI (Serial Peripheral Interface)
+- **특징**: 마스터-슬레이브 방식의 동기식 통신
+- **핀**: MOSI, MISO, SCK, CS
+- **속도**: MHz 단위의 빠른 데이터 전송
+- **활용**: 고해상도 디스플레이, SD 카드, DAC 등
+
+### UART (Universal Asynchronous Receiver-Transmitter)
+- **특징**: 비동기식 직렬 통신
+- **핀**: TX (전송), RX (수신)
+- **활용**: 시리얼 콘솔, GPS 모듈, 블루투스 모듈
+
+### 비교:
+| 프로토콜 | 속도 | 복잡성 | 필요 핀 수 |
+|----------|------|--------|------------|
+| SPI      | 빠름 | 높음   | 4+         |
+| I2C      | 중간 | 중간   | 2          |
+| UART     | 느림 | 낮음   | 2          |
+
+## 6. PCIe (Peripheral Component Interconnect Express)
+
+- 고속 데이터 전송을 위한 직렬 통신 인터페이스
+- Raspberry Pi 4 및 그 이상의 모델에서 PCIe 레인 제공
+- Raspberry Pi Compute Module 4 (CM4)에서 PCIe 2.0 x1 레인 사용 가능 (최대 5Gbps)
+
+## 결론
+
+Raspberry Pi의 GPIO와 다양한 통신 프로토콜은 폭넓은 하드웨어 제어와 통신을 가능하게 합니다. 풀업 및 풀다운 저항의 적절한 사용은 안정적인 입력 신호 처리를 보장하며, 다양한 통신 프로토콜은 외부 장치와의 효율적인 데이터 교환을 지원합니다. 이러한 기능들은 Raspberry Pi를 이용한 다양한 프로젝트와 응용 프로그램 개발에 핵심적인 역할을 합니다.
