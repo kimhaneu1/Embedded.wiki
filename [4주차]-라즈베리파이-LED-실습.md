@@ -12,6 +12,21 @@
 
 ## 전기 전자 이론
 
+### 전압과 전류
+
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/144c050f-e005-4bbb-8080-daf03c89b299">
+
+- 전압: 전기를 공급하기 위해 사용되는 전기적 차이 [단위: 볼트(V)]
+- 전류: 흐르는 전기의 양을 나타내고 전압에 의해 유도됨 [단위: 암페어(A)]
+
+### 옴의 법칙
+
+<img width="179" alt="image" src="https://github.com/user-attachments/assets/43b74ae4-7013-42d8-8450-d01f3a978f7c">
+
+- 전압은 전류와 저항을 곱한 값이다. (전류가 증가하면 전압도 증가함)
+- 전류는 저항과 반비례한다. (저항이 증가하면 전류가 감소함)
+- 저항은 전압과 비례한다. (저항이 증가하면 전압도 증가함)
+
 ### 아날로그와 디지털신호
 
 <img width="490" alt="image" src="https://github.com/user-attachments/assets/8748200a-b6a9-4034-b517-a2980ddad8d8">
