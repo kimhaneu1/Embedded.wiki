@@ -1,96 +1,101 @@
-## 실습 환경
+# DHT11 온습도 센서 실습 보고서
 
-```
+## 1. 실습 환경 구성
+
+### 1.1 운영체제 업그레이드
+
+실습에 앞서 운영체제를 최신 상태로 업그레이드합니다.
+
+```bash
 sudo apt-get update
 sudo apt-get upgrade
 ```
-> 먼저 운영체제를 업그레이드 해준다.
 
-git clone https://github.com/adafruit/Adafruit_Python_DHT.git 으로 라이브러리 설치 (홈 디렉터리에 설치)
+### 1.2 라이브러리 설치
 
-1. ls 명령어로 설치한 라이브러리 폴더 이름을 클릭!
-2. ```cd Adafruit_Python_DHT``` 입력해서 해당 폴더로 이동
-3. ```sudo python setup.py install``` 명령어 실행
+#### Adafruit Python DHT 라이브러리 설치
+1. 홈 디렉토리에서 다음 명령어를 실행하여 라이브러리를 클론합니다.
+   ```bash
+   git clone https://github.com/adafruit/Adafruit_Python_DHT.git
+   ```
+2. 설치된 라이브러리 폴더로 이동합니다.
+   ```bash
+   cd Adafruit_Python_DHT
+   ```
+3. 설치 스크립트를 실행합니다.
+   ```bash
+   sudo python setup.py install
+   ```
 
-- 다시 home 으로 이동해서 ```sudo apt-get install –y libgpiod-dev``` 명령어로 libgpiod 설치
-- libgpiod는 파이썬 패키지가 아니라 시스템 패키지로 설치해야 하는 라이브러리 입니다.
-- 라즈베리 파이의 패키지 관리 도구인 apt를 사용해야 합니다.
-
-```
-sudo pip3 install adafruit-circuitpython-dht
-```
-> 이 명령어는 dht11 실습을 위한 파이썬 라이브러리를 설치하는건데, 사용하니까 다음과 같은 오류가 떴다.
-
-#### 오류 메세지
-
-> 오류
-```
-error: externally-managed-environment
-
-× This environment is externally managed
-╰─> To install Python packages system-wide, try apt install
-    python3-xyz, where xyz is the package you are trying to
-    install.
-```
-- 가상환경을 사용하지 않은 상태일때, 가상환경을 먼저 생성했다.
-
-> 가상환경 생성
-
-```
-python3 -m venv ~/dht11_env
+#### libgpiod 설치
+libgpiod는 시스템 패키지로 설치해야 하는 라이브러리입니다. 홈 디렉토리로 이동 후 다음 명령어를 실행합니다.
+```bash
+sudo apt-get install -y libgpiod-dev
 ```
 
-> 가상환경 활성화
+#### Adafruit CircuitPython DHT 라이브러리 설치
+DHT11 센서 사용을 위한 Python 라이브러리를 설치합니다.
 
-```
-source ~/dht11_env/bin/activate
-```
+1. 가상 환경 생성 및 활성화
+   ```bash
+   python3 -m venv ~/dht11_env
+   source ~/dht11_env/bin/activate
+   ```
 
-- python 가상환경을 사용해서 가상환경내에서 라이브러리를 깔았다.
+2. 라이브러리 설치
+   ```bash
+   pip3 install adafruit-circuitpython-dht
+   ```
 
-```
-pip3 install adafruit-circuitpython-dht
-```
+## 2. 하드웨어 연결
 
-> sudo를 빼고 이렇게 입력했더니 다운로드 성공.
+DHT11 센서와 라즈베리 파이를 다음과 같이 연결합니다:
 
-<br>
-이제 adafruit를 import해서 파이썬에서 dht11 데이터를 받을수있다.
-<br>
+- 센서 VCC: 1번 핀 (3.3V)
+- 센서 GND: 6번 핀 (Ground)
+- 센서 DAT: 7번 핀 (GPIO 4)
 
-### 코드
+<img width="400" alt="07" src="https://github.com/user-attachments/assets/ee6e8f65-749a-4f61-a98b-5f07ee1ef3df">
 
-```
+## 3. 소프트웨어 구현
+
+다음 Python 코드를 사용하여 DHT11 센서에서 데이터를 읽어옵니다.
+
+```python
 import time
 import board
 import adafruit_dht
 
 dhtDevice = adafruit_dht.DHT11(board.D4)
+
 temperature_c = dhtDevice.temperature        
 temperature_f = temperature_c * (9 / 5) + 32    
 humidity = dhtDevice.humidity
+
 print("Temp: {:.1f} F / {:.1f} C    Humidity: {}% ".format(temperature_f, temperature_c, humidity))
+
 time.sleep(2.0)
 ```
 
-### 하드웨어 연결
+## 4. 실행 결과
 
-<img width="400" alt="07" src="https://github.com/user-attachments/assets/ee6e8f65-749a-4f61-a98b-5f07ee1ef3df">
-
-- 온습도 센서 VCC : 1번 핀 (3.3v) - 3.3v 전압 핀
-
-- 온습도 센서 GND : 6번 핀 (Ground) - ground
-
-- 온습도 센서 DAT : GPIO 4 (7번핀)
-
-### 결과화면
+코드 실행 시 다음과 같은 결과 화면이 출력되었습니다:
 
 <img width="500" alt="image" src="https://github.com/user-attachments/assets/9c8c7628-0970-463f-a130-a89b4f5c3c66">
 
-- 모듈은 잘 불러오는데 dht11 센서의 연결이 잘못됬는지 확인하라는 경고창이 뜬다. 센서가 불량인것같다.
+## 5. 문제점 및 개선 방안
 
+실행 결과, 모듈은 정상적으로 불러왔으나 DHT11 센서의 연결에 문제가 있는 것으로 보입니다. 다음과 같은 개선 방안을 제시합니다:
 
-***
+1. 센서 연결 상태 재확인
+2. 다른 GPIO 핀으로 변경 시도
+3. 센서 교체 고려
+
+## 6. 결론
+
+본 실습을 통해 DHT11 온습도 센서의 설치 및 구동 과정을 학습하였습니다. 하드웨어 연결에 문제가 있어 정확한 데이터를 얻지 못했으나, 문제 해결 과정을 통해 실제 환경에서의 센서 운용 시 발생할 수 있는 문제점과 그 해결 방안에 대해 고민해볼 수 있었습니다.
+
+* * *
 
 <img width="378" alt="01" src="https://github.com/user-attachments/assets/54c082f3-f4be-4756-9909-9a92717752fc">
 <img width="317" alt="02" src="https://github.com/user-attachments/assets/40a4a196-58d1-4baa-8fd6-c52866739317">
