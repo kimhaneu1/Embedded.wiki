@@ -83,7 +83,9 @@ time.sleep(2.0)
 
 ### 결과화면
 
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/9c8c7628-0970-463f-a130-a89b4f5c3c66">
 
+- 모듈은 잘 불러오는데 dht11 센서의 연결이 잘못됬는지 확인하라는 경고창이 뜬다. 센서가 불량인것같다.
 
 
 ***
