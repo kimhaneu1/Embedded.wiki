@@ -108,14 +108,52 @@ time.sleep(2.0)
 본 실습을 통해 DHT11 온습도 센서의 설치 및 구동 과정을 학습하였습니다. 하드웨어 연결에 문제가 있어 정확한 데이터를 얻지 못했으나, 문제 해결 과정을 통해 실제 환경에서의 센서 운용 시 발생할 수 있는 문제점과 그 해결 방안에 대해 고민해볼 수 있었습니다.
 
 * * *
+# node‐red gpio 실습 보고서
 
 <img width="600" alt="01" src="https://github.com/user-attachments/assets/54c082f3-f4be-4756-9909-9a92717752fc">
+
+```
+bash <(curl -sL https://raw.githubusercontent.com/node-red/linux-installers/master/deb/update-nodejs-and-nodered)
+```
+- 이 명령어로 최신 nodejs와 node-red를 다운받았다. [참고자료](https://github.com/sunbang123/embedded/wiki/Start-Node%E2%80%90RED-GPIO-&-dht11-in-Raspberrypi5#%EC%84%A4%EC%B9%98-%EB%AA%85%EB%A0%B9%EC%96%B4)
+
 <img width="600" alt="02" src="https://github.com/user-attachments/assets/40a4a196-58d1-4baa-8fd6-c52866739317">
+
+- node v20.18.0, npm 10.8.2, node-red 4.0.5 다운로드됨.
+
 <img width="800" alt="03" src="https://github.com/user-attachments/assets/af3b19af-3679-4288-ad1c-8a6e8b100b86">
+
+- node-red 명령어를 입력해서 서버내부에서 실행함! "http://127.0.0.1:1888/" 으로 접근해서 노드레드 엶.
+
 <img width="600" alt="04" src="https://github.com/user-attachments/assets/28cc08da-5744-44ae-92b8-0bff6281d144">
+
+- ~/.node-red 폴더로 이동해서 라이브러리인 pi-gpio 설치함. 
+- node_modules폴더 안에 node-red-node-pi-gpio라는 폴더가 설치된걸 보고 설치됬는지 확인
+
 <img width="600" alt="05" src="https://github.com/user-attachments/assets/77673ef1-aa00-43b2-81a9-8fe732092e4d">
+
+- node-red pallete에서 iiot2k/node-red-gpiox를 설치함. 그럼 이제 gpio 제어 노드사용할수있음~
+
 <img width="500" alt="06" src="https://github.com/user-attachments/assets/9c733155-d0bd-4c7c-9ef2-031d2a4b577b">
+
+- boolean 타입으로 0 1 신호를 줌. 왜? LED전기 신호로 전구를 껐다켰다하려고.
+
 <img width="500" alt="07" src="https://github.com/user-attachments/assets/5b5eaf5f-d8a5-48ff-8037-1ba416b95d4d">
+
+- gpio pin 노드하고 gpio output을 같게 해줌.
+
 <img width="350" alt="08" src="https://github.com/user-attachments/assets/c0e470ac-a772-47ab-8f7f-5e2b5b0f5f2e">
+
+- 노란색 ok 신호가 뜨면 설치가 잘 된것!
+
 <img width="350" alt="09" src="https://github.com/user-attachments/assets/db58a68e-57f6-4735-8fc7-c42b15396a0e">
+
+- 1 injection을 주면 pin true, redlight는 1신호가 들어감
+
 <img width="350" alt="10" src="https://github.com/user-attachments/assets/513b1de4-10dd-43ba-8dad-640b77b16144">
+
+- 0 injection을 주면 pin false, redlight는 0신호가 들어감
+
+***
+
+저항을 잃어버려서 실습은못했지만 node-red는 잘작동함!!
