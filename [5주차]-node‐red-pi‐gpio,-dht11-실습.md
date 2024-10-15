@@ -18,6 +18,9 @@ sudo apt-get upgrade
    ```bash
    git clone https://github.com/adafruit/Adafruit_Python_DHT.git
    ```
+<img width="600" alt="11" src="https://github.com/user-attachments/assets/0cc90a07-a5bb-4050-a644-6b8f7792518a">
+
+
 2. 설치된 라이브러리 폴더로 이동합니다.
    ```bash
    cd Adafruit_Python_DHT
@@ -36,6 +39,12 @@ sudo apt-get install -y libgpiod-dev
 #### Adafruit CircuitPython DHT 라이브러리 설치
 DHT11 센서 사용을 위한 Python 라이브러리를 설치합니다.
 
+<img width="600" alt="12" src="https://github.com/user-attachments/assets/d6c9625d-f009-4aac-a1ee-f87d60b95ba3">
+
+> 오류 메세지 해석: 해당 Python 환경이직접 패키지를 설치하거나 수정할 수 없음.
+
+- 그래서 가상환경을 썼다.
+
 1. 가상 환경 생성 및 활성화
    ```bash
    python3 -m venv ~/dht11_env
@@ -46,6 +55,7 @@ DHT11 센서 사용을 위한 Python 라이브러리를 설치합니다.
    ```bash
    pip3 install adafruit-circuitpython-dht
    ```
+<img width="600" alt="13" src="https://github.com/user-attachments/assets/8246884d-8e9b-4bdb-bf19-61c75e82f912">
 
 ## 2. 하드웨어 연결
 
@@ -77,6 +87,8 @@ print("Temp: {:.1f} F / {:.1f} C    Humidity: {}% ".format(temperature_f, temper
 time.sleep(2.0)
 ```
 
+<img width="600" alt="14" src="https://github.com/user-attachments/assets/5eb3ff6b-06bb-4d32-839c-087ef0b0efb3">
+
 ## 4. 실행 결과
 
 코드 실행 시 다음과 같은 결과 화면이 출력되었습니다:
@@ -97,17 +109,13 @@ time.sleep(2.0)
 
 * * *
 
-<img width="378" alt="01" src="https://github.com/user-attachments/assets/54c082f3-f4be-4756-9909-9a92717752fc">
-<img width="317" alt="02" src="https://github.com/user-attachments/assets/40a4a196-58d1-4baa-8fd6-c52866739317">
-<img width="531" alt="03" src="https://github.com/user-attachments/assets/af3b19af-3679-4288-ad1c-8a6e8b100b86">
-<img width="328" alt="04" src="https://github.com/user-attachments/assets/28cc08da-5744-44ae-92b8-0bff6281d144">
-<img width="407" alt="05" src="https://github.com/user-attachments/assets/77673ef1-aa00-43b2-81a9-8fe732092e4d">
-<img width="374" alt="06" src="https://github.com/user-attachments/assets/9c733155-d0bd-4c7c-9ef2-031d2a4b577b">
-<img width="389" alt="07" src="https://github.com/user-attachments/assets/5b5eaf5f-d8a5-48ff-8037-1ba416b95d4d">
-<img width="202" alt="08" src="https://github.com/user-attachments/assets/c0e470ac-a772-47ab-8f7f-5e2b5b0f5f2e">
-<img width="210" alt="09" src="https://github.com/user-attachments/assets/db58a68e-57f6-4735-8fc7-c42b15396a0e">
-<img width="218" alt="10" src="https://github.com/user-attachments/assets/513b1de4-10dd-43ba-8dad-640b77b16144">
-<img width="327" alt="11" src="https://github.com/user-attachments/assets/0cc90a07-a5bb-4050-a644-6b8f7792518a">
-<img width="327" alt="12" src="https://github.com/user-attachments/assets/d6c9625d-f009-4aac-a1ee-f87d60b95ba3">
-<img width="330" alt="13" src="https://github.com/user-attachments/assets/8246884d-8e9b-4bdb-bf19-61c75e82f912">
-<img width="414" alt="14" src="https://github.com/user-attachments/assets/5eb3ff6b-06bb-4d32-839c-087ef0b0efb3">
+<img width="600" alt="01" src="https://github.com/user-attachments/assets/54c082f3-f4be-4756-9909-9a92717752fc">
+<img width="600" alt="02" src="https://github.com/user-attachments/assets/40a4a196-58d1-4baa-8fd6-c52866739317">
+<img width="800" alt="03" src="https://github.com/user-attachments/assets/af3b19af-3679-4288-ad1c-8a6e8b100b86">
+<img width="600" alt="04" src="https://github.com/user-attachments/assets/28cc08da-5744-44ae-92b8-0bff6281d144">
+<img width="600" alt="05" src="https://github.com/user-attachments/assets/77673ef1-aa00-43b2-81a9-8fe732092e4d">
+<img width="500" alt="06" src="https://github.com/user-attachments/assets/9c733155-d0bd-4c7c-9ef2-031d2a4b577b">
+<img width="500" alt="07" src="https://github.com/user-attachments/assets/5b5eaf5f-d8a5-48ff-8037-1ba416b95d4d">
+<img width="350" alt="08" src="https://github.com/user-attachments/assets/c0e470ac-a772-47ab-8f7f-5e2b5b0f5f2e">
+<img width="350" alt="09" src="https://github.com/user-attachments/assets/db58a68e-57f6-4735-8fc7-c42b15396a0e">
+<img width="350" alt="10" src="https://github.com/user-attachments/assets/513b1de4-10dd-43ba-8dad-640b77b16144">
