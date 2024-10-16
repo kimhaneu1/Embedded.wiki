@@ -103,9 +103,12 @@ time.sleep(2.0)
 2. 다른 GPIO 핀으로 변경 시도
 3. 센서 교체 고려
 
-## 6. 결론
+## 6. 문제해결
 
-본 실습을 통해 DHT11 온습도 센서의 설치 및 구동 과정을 학습하였습니다. 하드웨어 연결에 문제가 있어 정확한 데이터를 얻지 못했으나, 문제 해결 과정을 통해 실제 환경에서의 센서 운용 시 발생할 수 있는 문제점과 그 해결 방안에 대해 고민해볼 수 있었습니다.
+<img width="600" alt="18" src="https://github.com/user-attachments/assets/947b07a5-7e78-422a-8ac9-c4715642e955">
+
+- 아무래도 문제점을 찾지 못해서 가상환경를 지우고 재설치하는 명령어를 입력했습니다.
+- 간단하게 해결이 되서 좋았습니다.
 
 * * *
 # node‐red gpio 실습 보고서
@@ -154,6 +157,10 @@ bash <(curl -sL https://raw.githubusercontent.com/node-red/linux-installers/mast
 
 - 0 injection을 주면 pin false, redlight는 0신호가 들어감
 
-***
+#### 플로우 설정
 
-저항을 잃어버려서 실습은못했지만 node-red는 잘작동함!!
+<img width="507" alt="19" src="https://github.com/user-attachments/assets/75a88bbb-7a6e-42cc-b649-c878ae093e0c">
+<img width="488" alt="20" src="https://github.com/user-attachments/assets/0afbcf0e-184b-4361-a9a1-c6b61b8cdba3">
+
+https://github.com/user-attachments/assets/93fa92cf-b8e4-4ffe-a73e-04238af8a35e
+> 결과영상
