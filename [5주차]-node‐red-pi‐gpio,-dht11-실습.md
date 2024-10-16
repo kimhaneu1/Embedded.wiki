@@ -203,7 +203,10 @@ Node-RED 실행:
 
 https://github.com/user-attachments/assets/93fa92cf-b8e4-4ffe-a73e-04238af8a35e
 
+
 *** 
+
+### 후기
 <details>
   <summary> 🔥후기🔥 </summary>  
 본 실습을 통해 DHT11 온습도 센서의 사용법과 Node-RED를 이용한 GPIO 제어 방법을 알게 됨. 
