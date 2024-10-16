@@ -1,1 +1,10 @@
-Welcome to the Embedded wiki!
+
+- [[1주차] 임베디드 시스템 개요](https://github.com/kimhaneu1/Embedded/wiki/%5B1%EC%A3%BC%EC%B0%A8%5D-%EC%9E%84%EB%B2%A0%EB%94%94%EB%93%9C-%EC%8B%9C%EC%8A%A4%ED%85%9C-%EA%B0%9C%EC%9A%94)
+
+- [[2주차] 라즈베리파이 버전 별 변화 및 프로젝트 사례](https://github.com/kimhaneu1/Embedded/wiki/%5B2%EC%A3%BC%EC%B0%A8%5D-%EB%9D%BC%EC%A6%88%EB%B2%A0%EB%A6%AC%ED%8C%8C%EC%9D%B4-%EB%B2%84%EC%A0%84-%EB%B3%84-%EB%B3%80%ED%99%94-%EB%B0%8F-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%82%AC%EB%A1%80)
+
+- [[3주차] 라즈베리파이 실습환경 구축(PuTTY, VNC)](https://github.com/kimhaneu1/Embedded/wiki/%5B3%EC%A3%BC%EC%B0%A8%5D-%EB%9D%BC%EC%A6%88%EB%B2%A0%EB%A6%AC%ED%8C%8C%EC%9D%B4-%EC%8B%A4%EC%8A%B5%ED%99%98%EA%B2%BD-%EA%B5%AC%EC%B6%95(PuTTY,-VNC))
+
+- [[4주차] 라즈베리파이 LED 실습](https://github.com/kimhaneu1/Embedded/wiki/%5B4%EC%A3%BC%EC%B0%A8%5D-%EB%9D%BC%EC%A6%88%EB%B2%A0%EB%A6%AC%ED%8C%8C%EC%9D%B4-LED-%EC%8B%A4%EC%8A%B5)
+
+- [[5주차] node‐red pi‐gpio, dht11 실습](https://github.com/kimhaneu1/Embedded/wiki/%5B5%EC%A3%BC%EC%B0%A8%5D-node%E2%80%90red-pi%E2%80%90gpio,-dht11-%EC%8B%A4%EC%8A%B5)
