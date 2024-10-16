@@ -157,7 +157,7 @@ bash <(curl -sL https://raw.githubusercontent.com/node-red/linux-installers/mast
 
 - 0 injection을 주면 pin false, redlight는 0신호가 들어감
 
-#### 플로우 설정
+#### 플로우 설정(가독성을 위해 redlight 이름설정 안함)
 
 <img width="507" alt="19" src="https://github.com/user-attachments/assets/75a88bbb-7a6e-42cc-b649-c878ae093e0c">
 <img width="488" alt="20" src="https://github.com/user-attachments/assets/0afbcf0e-184b-4361-a9a1-c6b61b8cdba3">
