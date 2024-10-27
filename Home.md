@@ -9,4 +9,5 @@
 
 - [[6주차] node‐red pi‐gpio, dht11 실습](https://github.com/kimhaneu1/Embedded/wiki/%5B6%EC%A3%BC%EC%B0%A8%5D-node%E2%80%90red-pi%E2%80%90gpio,-dht11-%EC%8B%A4%EC%8A%B5)
 
-![FNW7PqpUYAAmiva](https://github.com/user-attachments/assets/2b2481f3-c61f-44bb-967c-dc2213cf7f2c)
+![FNW7PqpUYAAmiva](https://github.com/user-attachments/assets/dec84e68-1da8-400b-9676-2bf8cb214384)
+
