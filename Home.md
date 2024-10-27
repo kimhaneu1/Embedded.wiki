@@ -8,3 +8,5 @@
 - [[4주차] 라즈베리파이 LED 실습](https://github.com/kimhaneu1/Embedded/wiki/%5B4%EC%A3%BC%EC%B0%A8%5D-%EB%9D%BC%EC%A6%88%EB%B2%A0%EB%A6%AC%ED%8C%8C%EC%9D%B4-LED-%EC%8B%A4%EC%8A%B5)
 
 - [[6주차] node‐red pi‐gpio, dht11 실습](https://github.com/kimhaneu1/Embedded/wiki/%5B6%EC%A3%BC%EC%B0%A8%5D-node%E2%80%90red-pi%E2%80%90gpio,-dht11-%EC%8B%A4%EC%8A%B5)
+
+![FNW7PqpUYAAmiva](https://github.com/user-attachments/assets/2b2481f3-c61f-44bb-967c-dc2213cf7f2c)
