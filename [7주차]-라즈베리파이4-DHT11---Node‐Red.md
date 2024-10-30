@@ -75,7 +75,7 @@
 
 ### 3.4 그룹 설정 🗂️
 
-<img src="https://github.com/user-attachments/assets/ede11bc4-8242-403d-933f-19ad0cccac5d" width="500px">
+<img src="https://github.com/user-attachments/assets/ede11bc4-8242-403d-933f-19ad0cccac5d" width="300px">
 
 ```markdown
 ✨ 대시보드 구성
@@ -86,7 +86,7 @@
 ## 4. 구현 결과
 ### 4.1 최종 대시보드 화면 📱
 
-<img src="https://github.com/user-attachments/assets/3504c232-f28d-4802-9e8d-b6b5ce582b38" width="700px">
+<img src="https://github.com/user-attachments/assets/3504c232-f28d-4802-9e8d-b6b5ce582b38" width="500px">
 
 ```markdown
 ✨ 실시간 모니터링 화면
