@@ -5,7 +5,7 @@
 2. [시스템 구성](#2-시스템-구성)
 3. [Node-RED 구현](#3-node-red-구현)
 4. [구현 결과](#4-구현-결과)
-5. [후기](#4-후기)
+5. [후기](#5-후기)
 
 ## 1. 개요
 ### 1.1 프로젝트 소개 📝
@@ -85,33 +85,3 @@
 ## 5. 후기
 - DHT11 센서 기반 온습도 모니터링 시스템 구현 완료
 - Node-RED를 활용한 효율적인 데이터 시각화 달성
-
-
-
-
-
-## 노드 설정
-<img width="383" alt="5" src="https://github.com/user-attachments/assets/981b454e-cacd-4340-b30d-f2cbaf08be3f">
-- dht노드 설정임
-
-<img width="470" alt="msgpayload설정" src="https://github.com/user-attachments/assets/45c1f876-5c90-4fce-8765-4d30e30538ed">
-- humidity debug 이전에 연결한 function을 잇는 노드임.
-
-## 노드 설정
-
-<img width="760" alt="결과화면" src="https://github.com/user-attachments/assets/bd68c9ee-aa04-4bb3-b12d-30a6fc2fb5d1">
-
-- 전체 구조도와 실행시 디버그 결과화면임
-
-
-<img width="524" alt="온습도결과화면게이지노드레드 - 복사본" src="https://github.com/user-attachments/assets/a6969a1a-c5d5-4c56-acce-51a835feee71">
-
-게이지 노드를 추가!
-
-<img width="238" alt="6" src="https://github.com/user-attachments/assets/ede11bc4-8242-403d-933f-19ad0cccac5d">
-
-그룹을 만들어주고 게이지 노드에 group1 적용해줌.
-
-## 결과화면
-
-<img width="319" alt="온습도결과화면게이지" src="https://github.com/user-attachments/assets/3504c232-f28d-4802-9e8d-b6b5ce582b38">
