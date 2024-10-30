@@ -32,6 +32,21 @@
 | UI | 대시보드 플러그인 |
 
 ## 3. Node-RED 구현
+
+#### 라즈베리파이 4 dht sensor 다운로드
+
+```
+sudo npm install --unsafe-perm -g node-dht-sensor
+sudo npm install --unsafe-perm -g node-red-contrib-dht-sensor
+```
+
+#### node-red dht sensor, dashboard 노드 다운로드
+
+```
+node-red-contrib-dht-sensor
+node-red-dashboard
+```
+
 ### 3.1 기본 노드 구성 🔌
 #### 3.1.1 DHT 노드 설정
 
