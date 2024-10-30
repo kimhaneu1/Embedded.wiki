@@ -34,7 +34,9 @@
 ## 3. Node-RED 구현
 ### 3.1 기본 노드 구성 🔌
 #### 3.1.1 DHT 노드 설정
-![DHT 노드 설정](https://github.com/user-attachments/assets/981b454e-cacd-4340-b30d-f2cbaf08be3f)
+
+<img src="https://github.com/user-attachments/assets/981b454e-cacd-4340-b30d-f2cbaf08be3f" width="700px">
+
 ```markdown
 ✨ DHT11 센서의 기본 설정
 - GPIO 핀 설정
@@ -42,7 +44,9 @@
 ```
 
 #### 3.1.2 메시지 페이로드 설정
-![메시지 페이로드 설정](https://github.com/user-attachments/assets/45c1f876-5c90-4fce-8765-4d30e30538ed)
+
+<img src="https://github.com/user-attachments/assets/45c1f876-5c90-4fce-8765-4d30e30538ed" width="700px">
+
 ```markdown
 ✨ 데이터 처리 플로우
 - 습도 데이터 처리
@@ -50,7 +54,9 @@
 ```
 
 ### 3.2 시스템 구조도 📊
-![전체 구조도](https://github.com/user-attachments/assets/bd68c9ee-aa04-4bb3-b12d-30a6fc2fb5d1)
+
+<img src="https://github.com/user-attachments/assets/bd68c9ee-aa04-4bb3-b12d-30a6fc2fb5d1" width="700px">
+
 ```markdown
 ✨ 전체 시스템 구성
 - 노드 연결 구조
@@ -58,7 +64,9 @@
 ```
 
 ### 3.3 게이지 노드 구현 🎛️
-![게이지 노드 결과](https://github.com/user-attachments/assets/a6969a1a-c5d5-4c56-acce-51a835feee71)
+
+<img src="https://github.com/user-attachments/assets/a6969a1a-c5d5-4c56-acce-51a835feee71" width="700px">
+
 ```markdown
 ✨ 시각화 구성요소
 - 온도/습도 게이지 추가
@@ -66,7 +74,9 @@
 ```
 
 ### 3.4 그룹 설정 🗂️
-![그룹 설정](https://github.com/user-attachments/assets/ede11bc4-8242-403d-933f-19ad0cccac5d)
+
+<img src="https://github.com/user-attachments/assets/ede11bc4-8242-403d-933f-19ad0cccac5d" width="700px">
+
 ```markdown
 ✨ 대시보드 구성
 - group1 설정
@@ -75,7 +85,9 @@
 
 ## 4. 구현 결과
 ### 4.1 최종 대시보드 화면 📱
-![최종 결과 화면](https://github.com/user-attachments/assets/3504c232-f28d-4802-9e8d-b6b5ce582b38)
+
+<img src="https://github.com/user-attachments/assets/3504c232-f28d-4802-9e8d-b6b5ce582b38" width="700px">
+
 ```markdown
 ✨ 실시간 모니터링 화면
 - 온도/습도 게이지 표시
