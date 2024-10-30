@@ -35,7 +35,7 @@
 ### 3.1 기본 노드 구성 🔌
 #### 3.1.1 DHT 노드 설정
 
-<img src="https://github.com/user-attachments/assets/981b454e-cacd-4340-b30d-f2cbaf08be3f" width="700px">
+<img src="https://github.com/user-attachments/assets/981b454e-cacd-4340-b30d-f2cbaf08be3f" width="500px">
 
 ```markdown
 ✨ DHT11 센서의 기본 설정
@@ -75,7 +75,7 @@
 
 ### 3.4 그룹 설정 🗂️
 
-<img src="https://github.com/user-attachments/assets/ede11bc4-8242-403d-933f-19ad0cccac5d" width="700px">
+<img src="https://github.com/user-attachments/assets/ede11bc4-8242-403d-933f-19ad0cccac5d" width="500px">
 
 ```markdown
 ✨ 대시보드 구성
