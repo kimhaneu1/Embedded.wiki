@@ -13,8 +13,11 @@
 
 - [[8주차] DHT11‐라즈베리파이 4 Node‐RED Maria DB](https://github.com/kimhaneu1/Embedded/wiki/%5B8%EC%A3%BC%EC%B0%A8%5D-DHT11%E2%80%90%EB%9D%BC%EC%A6%88%EB%B2%A0%EB%A6%AC%ED%8C%8C%EC%9D%B4-4---Node%E2%80%90RED---Maria-DB)
 
--[[9주차] 
+- [[9주차] 라즈베리파이4 Node‐Red USB 카메라 DHT11 모바일]
 (https://github.com/kimhaneu1/Embedded/wiki/%5B9%EC%A3%BC%EC%B0%A8%5D-%EB%9D%BC%EC%A6%88%EB%B2%A0%EB%A6%AC%ED%8C%8C%EC%9D%B44-Node%E2%80%90Red-USB-%EC%B9%B4%EB%A9%94%EB%9D%BC-DHT11-%EB%AA%A8%EB%B0%94%EC%9D%BC)
+
+- [개별프로젝트 계획서 ‐ 라즈베리파이 4를 활용한 센서 기반 미니게임 프로젝트]
+(https://github.com/kimhaneu1/Embedded/wiki/%EA%B0%9C%EB%B3%84%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B3%84%ED%9A%8D%EC%84%9C-%E2%80%90-%EB%9D%BC%EC%A6%88%EB%B2%A0%EB%A6%AC%ED%8C%8C%EC%9D%B4-4%EB%A5%BC-%ED%99%9C%EC%9A%A9%ED%95%9C-%EC%84%BC%EC%84%9C-%EA%B8%B0%EB%B0%98-%EB%AF%B8%EB%8B%88%EA%B2%8C%EC%9E%84-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8)
 
 ![FNW7PqpUYAAmiva](https://github.com/user-attachments/assets/dec84e68-1da8-400b-9676-2bf8cb214384)
 
