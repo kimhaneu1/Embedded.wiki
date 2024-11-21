@@ -21,5 +21,7 @@
 
 - [[10주차] 네트워크 시스템과 IP 주소 체계](https://github.com/kimhaneu1/Embedded/wiki/%5B10%EC%A3%BC%EC%B0%A8%5D-%EB%84%A4%ED%8A%B8%EC%9B%8C%ED%81%AC-%EC%8B%9C%EC%8A%A4%ED%85%9C%EA%B3%BC-IP-%EC%A3%BC%EC%86%8C-%EC%B2%B4%EA%B3%84)
 
+- [[11주차] AIoT (Artificial Intelligence of Things](https://github.com/kimhaneu1/Embedded/wiki/%5B11%EC%A3%BC%EC%B0%A8%5D-AIoT-(Artificial-Intelligence-of-Things)-%EA%B0%9C%EC%9A%94)
+
 ![FNW7PqpUYAAmiva](https://github.com/user-attachments/assets/dec84e68-1da8-400b-9676-2bf8cb214384)
 
